@@ -1,65 +1,175 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="max-w-4xl mx-auto px-8 py-10 bg-white">
+
+      {/* Header */}
+      <header className="text-center border-b pb-6">
+        <h1 className="text-4xl font-bold text-gray-900">
+          Muhammad Ali
+        </h1>
+
+        <p className="text-gray-600 mt-2">
+          Lahore, Pakistan
+        </p>
+
+        <p className="text-gray-600">
+          muhammadali@gmail.com | +92 300 1234567
+        </p>
+
+        <p className="text-blue-600">
+          github.com/muhammadali
+        </p>
+      </header>
+
+      {/* Summary */}
+      <section className="mt-8">
+        <h2 className="text-2xl font-semibold mb-3">
+          Professional Summary
+        </h2>
+
+        <p className="text-gray-700 leading-relaxed">
+          Motivated software developer with experience in
+          HTML, CSS, JavaScript, React, and Next.js.
+          Passionate about creating responsive and
+          user-friendly web applications.
+        </p>
+      </section>
+
+      {/* Education */}
+      <section className="mt-8 border-t pt-6">
+        <h2 className="text-2xl font-semibold mb-3">
+          Education
+        </h2>
+
+        <div>
+          <h3 className="font-bold">
+            Bachelor of Computer Science
+          </h3>
+
+          <p>
+            University of Lahore
+          </p>
+
+          <p className="text-gray-500">
+            2021 – 2025
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Experience */}
+      <section className="mt-8 border-t pt-6">
+        <h2 className="text-2xl font-semibold mb-3">
+          Work Experience
+        </h2>
+
+        <div className="mb-6">
+          <h3 className="font-bold">
+            Front-End Developer Intern
+          </h3>
+
+          <p className="text-gray-600">
+            ABC Software House
+          </p>
+
+          <p className="text-gray-500">
+            June 2024 – August 2024
+          </p>
+
+          <ul className="list-disc pl-6 mt-2">
+            <li>
+              Built responsive web pages using React.
+            </li>
+
+            <li>
+              Improved website performance.
+            </li>
+
+            <li>
+              Collaborated with UI/UX designers.
+            </li>
+          </ul>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Skills */}
+      <section className="mt-8 border-t pt-6">
+        <h2 className="text-2xl font-semibold mb-3">
+          Skills
+        </h2>
+
+        <div className="flex flex-wrap gap-3">
+          <span className="bg-gray-200 px-3 py-1 rounded">
+            HTML
+          </span>
+
+          <span className="bg-gray-200 px-3 py-1 rounded">
+            CSS
+          </span>
+
+          <span className="bg-gray-200 px-3 py-1 rounded">
+            JavaScript
+          </span>
+
+          <span className="bg-gray-200 px-3 py-1 rounded">
+            React
+          </span>
+
+          <span className="bg-gray-200 px-3 py-1 rounded">
+            Next.js
+          </span>
+
+          <span className="bg-gray-200 px-3 py-1 rounded">
+            Tailwind CSS
+          </span>
+        </div>
+      </section>
+
+      {/* Projects */}
+      <section className="mt-8 border-t pt-6">
+        <h2 className="text-2xl font-semibold mb-3">
+          Projects
+        </h2>
+
+        <div>
+          <h3 className="font-bold">
+            E-Commerce Website
+          </h3>
+
+          <p>
+            Developed a full responsive online shopping
+            website using React and Firebase.
+          </p>
+        </div>
+
+        <div className="mt-4">
+          <h3 className="font-bold">
+            Portfolio Website
+          </h3>
+
+          <p>
+            Built a personal portfolio using Next.js
+            and Tailwind CSS.
+          </p>
+        </div>
+      </section>
+
+      {/* Certifications */}
+      <section className="mt-8 border-t pt-6">
+        <h2 className="text-2xl font-semibold mb-3">
+          Certifications
+        </h2>
+
+        <ul className="list-disc pl-6">
+          <li>Meta Front-End Developer Certificate</li>
+          <li>JavaScript Algorithms Certification</li>
+        </ul>
+      </section>
+
+      {/* Footer */}
+      <footer className="mt-10 border-t pt-4 text-center text-gray-500">
+        © 2025 Muhammad Ali
+      </footer>
+
+    </main>
   );
 }
