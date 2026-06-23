@@ -5,19 +5,19 @@ export default function Home() {
       {/* Header */}
       <header className="text-center border-b pb-6">
         <h1 className="text-4xl font-bold text-gray-900">
-          Muhammad Ali
+          Moontaka Ahmed Snaha
         </h1>
 
         <p className="text-gray-600 mt-2">
-          Lahore, Pakistan
+          USA
         </p>
 
         <p className="text-gray-600">
-          muhammadali@gmail.com | +92 300 1234567
+          moontakaahmed@usf.edu | +13324653687
         </p>
 
         <p className="text-blue-600">
-          github.com/muhammadali
+          https://github.com/noom115
         </p>
       </header>
 
@@ -43,11 +43,11 @@ export default function Home() {
 
         <div>
           <h3 className="font-bold">
-            Bachelor of Computer Science
+            Business analytics and information system
           </h3>
 
           <p>
-            University of Lahore
+            University of South Florida, Tampa, FL
           </p>
 
           <p className="text-gray-500">
@@ -167,7 +167,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="mt-10 border-t pt-4 text-center text-gray-500">
-        © 2025 Muhammad Ali
+        © 2025 Moontaka Ahmed Snaha
       </footer>
 
     </main>
